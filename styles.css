@@ -1,0 +1,36 @@
+.navbar {
+        background-color: rgb(42, 42, 57);
+    }
+.navbar-brand img {
+        height: 50px;
+    }
+body {
+    background-image: url(https://cdn.wallpapersafari.com/38/13/sQtEFD.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h1 {
+        color:rgb(153, 0, 255);
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        text-align: center;
+    }
+P {
+    color: rgb(153, 0, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+.col-sm-4 img {
+    border-radius: 15px;
+    height: 500px;
+    width: 500px;
+    
+}
+input {
+            margin: 10px;
+            text-align: center;
+            inline-size: 1000px;
+        }   
+form {
+                text-align: center;
+         }

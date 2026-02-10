@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Seatwork 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+     <nav class="navbar navbar-expand-sm navbar-dark">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><img src="https://files.orangeapps.ph/disk001/School_Files/1/school-65/school_profile/1724046681-141.png" alt="Logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                <a class="nav-link" href="index.html">Shop</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="Page2.html">Locate</a>
+                    </ul>
+                <form class="d-flex">
+                <input class="form-control me-2" type="text" placeholder="Search">
+                <button class="btn btn-primary" type="button">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <h1 class="display-1"> Product Locator </h1>
+    <p> Need a laptop within budget? Enter your budget and let's find the right one for you!</p> <br>
+    <form>
+        <input type="number" id="budget" placeholder="Enter your budget"> <br>
+        <input type="button" onclick="compute_product()" value="Brand and discount">
+    </form>
+    <div id="output" style="color: white; font-size:50px; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; text-align:center"></div>
+    <script src="main.js"></script>
+
+</body>
+</html>
+
+
+<!-- Compute for 20% 
+ 
+Put input, compute for users discount, Button saying brands & discounts, at the very bottom the total will show for available discounts in recommended stores-->
